@@ -3,7 +3,7 @@
 `go <command> [arguments]`
 ### The commands are:
 
-`bug         start a bug report`
+`bugstart a bug report`
 `build       compile packages and dependencies`
 `clean       remove object files and cached files`
 `doc         show documentation for package or symbol`
