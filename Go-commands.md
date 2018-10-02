@@ -3,20 +3,20 @@
 `go <command> [arguments]`
 ### The commands are:
 
-`bug         start a bug report`
-build       compile packages and dependencies
-clean       remove object files and cached files
-doc         show documentation for package or symbol
-env         print Go environment information
-fix         update packages to use new APIs
-fmt         gofmt (reformat) package sources
-generate    generate Go files by processing source
-get         download and install packages and dependencies
-install     compile and install packages and dependencies
-list        list packages or modules
-mod         module maintenance
-run         compile and run Go program
-test        test packages
-tool        run specified go tool
-version     print Go version
-vet         report likely mistakes in packages
+`bug         start a bug report` <br>
+`build       compile packages and dependencies` <br>
+`clean       remove object files and cached files` <br>
+`doc         show documentation for package or symbol` <br>
+`env         print Go environment information` <br>
+`fix         update packages to use new APIs` <br>
+`fmt         gofmt (reformat) package sources` <br>
+`generate    generate Go files by processing source` <br>
+`get         download and install packages and dependencies` <br>
+`install     compile and install packages and dependencies` <br>
+`list        list packages or modules` <br>
+`mod         module maintenance` <br>
+`run         compile and run Go program` <br>
+`test        test packages` <br>
+`tool        run specified go tool` <br>
+`version     print Go version` <br>
+`vet         report likely mistakes in packages` <br>
